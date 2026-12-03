@@ -1,0 +1,1730 @@
+
+const SITE = {
+  name: "Patinha & Cia",
+  description: "Produtos selecionados e dicas para cuidar melhor dos seus pets.",
+  email: "contato@patinhaecia.com.br"
+};
+
+const STORES = {
+  "mercado-livre": "Mercado Livre",
+  "tiktok-shop": "TikTok Shop"
+};
+
+const CATEGORIES = {
+  alimentacao: "Alimentação",
+  brinquedos: "Brinquedos",
+  roupas: "Roupas e acessórios",
+  higiene: "Higiene",
+  passeio: "Passeio",
+  conforto: "Conforto",
+  saude: "Saúde e bem-estar",
+  outros: "Outros"
+};
+
+const PRODUCTS = [
+  {
+    slug: "comedouro-bebedouro-automatico-2-em-1",
+    name: "Comedouro e Bebedouro Automático Duplo 2em1 Pet 800ml Água 1600ml Ração Desmontável Base Antiderrapante Snickzo para Gatos",
+    category: "alimentacao",
+    store: "mercado-livre",
+    price: "R$ 69,99",
+    url: "https://meli.la/2GHmZPS",
+    image: "/img/produto1.png",
+    images: [
+      "/img/produto1.png"
+    ],
+    description: "Procurando praticidade no dia a dia do seu pet, mesmo quando você sai de casa? Esse kit comedouro e bebedouro 2 em 1 funciona por gravidade, sem precisar de energia elétrica, perfeito para gatos e cachorros de pequeno e médio porte. Ideal para quem trabalha fora, faz passeios curtos ou quer deixar a rotina de alimentação do animal mais tranquila.",
+    emoji: "🐾",
+    featured: true,
+    tags: ["cães", "gatos", "alimentação"]
+  },
+  {
+    slug: "Kit Escova Rasqueadeira Pet + Luva Removedora de Pelos de Cachorro e Gato Tira Pelos Mortos Pelo Longo e Curto Boa Dica",
+    name: "Kit Escova Rasqueadeira Pet + Luva Removedora de Pelos de Cachorro e Gato Tira Pelos Mortos Pelo Longo e Curto Boa Dica",
+    category: "higiene",
+    store: "mercado-livre",
+    price: "R$ 25,50",
+    url: "https://meli.la/1L6nk9D",
+    image: "/img/produto2.png",
+    images: [
+      "/img/produto2.png"
+    ],
+    description: "Este kit foi desenvolvido para facilitar a remoção de pelos soltos no dia a dia, mantendo o ambiente mais limpo e a pelagem do animal mais saudável. Composto por uma Luva Removedora de Pelos e uma Escova Rasqueadeira, permite tanto a limpeza superficial quanto uma remoção mais profunda dos pelos acumulados.",
+    emoji: "🐾",
+    featured: true,
+    tags: ["cães", "gatos", "higiene", "cuidados"]
+  },
+  {
+    slug: "Tapete Higiênico Descartável Luxena para Cães e Gatos 50x60 cm com 50 Unidades e Eliminação de Odor Com Camadas De Proteção",
+    name: "Tapete Higiênico Descartável Luxena para Cães e Gatos 50x60 cm com 50 Unidades e Eliminação de Odor Com Camadas De Proteção",
+    category: "higiene",
+    store: "mercado-livre",
+    price: "R$ 46,90",
+    url: "https://meli.la/19FUM2H",
+    image: "/img/produto3.png",
+    images: [
+      "/img/produto3.png"
+    ],
+    description: "Mantenha sua casa limpa e seu pet confortável com o Tapete Higiênico Descartável Ultra Absorvente. Produzido com materiais de alta qualidade, oferece absorção rápida, controle de odores e proteção contra vazamentos, proporcionando muito mais praticidade no dia a dia. Para uma melhor absorção e segurança utilize 2 tapetes. Principais Benefícios: Pacote com 50 unidades; Medidas de 50 x 60 cm; Gel superabsorvente para secagem rápida; Fitas adesivas que mantêm o tapete firme no chão e Barreiras laterais que ajudam a evitar vazamentos",
+    emoji: "🐾",
+    featured: true,
+    tags: ["cães", "gatos", "higiene", "cuidados"]
+  }
+];
+
+
+// ======================================================
+// 3. ARTIGOS DO BLOG
+// ======================================================
+
+const ARTICLES = [
+  {
+    slug: "brinquedos-que-gastam-energia-do-cao",
+    title: "5 brinquedos que gastam a energia do seu cão em 15 minutos",
+    excerpt: "Nem todo passeio longo resolve. Estes brinquedos trabalham o faro e o cérebro e ajudam a manter seu cão estimulado.",
+    category: "Brinquedos",
+    date: "18 de nov. de 2026",
+    reading: "5 min",
+    emoji: "🐕",
+    blocks: [
+      {
+        type: "p",
+        text: "Cansaço físico e cansaço mental são coisas diferentes. Um cão que corre muito, mas não usa o faro, pode continuar agitado dentro de casa."
+      },
+      {
+        type: "h",
+        text: "1. Tapete olfativo"
+      },
+      {
+        type: "p",
+        text: "Espalhe petiscos entre as tiras de feltro e deixe o cão farejar. É uma atividade interessante para estimular o comportamento natural de busca."
+      },
+      {
+        type: "h",
+        text: "2. Bolinha com guizo"
+      },
+      {
+        type: "p",
+        text: "Prefira bolinhas próprias para animais, resistentes e de tamanho adequado ao porte do seu cão."
+      },
+      {
+        type: "h",
+        text: "3. Mordedor de corda"
+      },
+      {
+        type: "p",
+        text: "Pode ser usado em brincadeiras supervisionadas de cabo de guerra. Verifique regularmente se o brinquedo está soltando fios."
+      },
+      {
+        type: "h",
+        text: "4. Brinquedos recheáveis"
+      },
+      {
+        type: "p",
+        text: "Podem ser preenchidos com alimentos adequados para cães e ajudam a manter o animal ocupado."
+      },
+      {
+        type: "h",
+        text: "5. Bolinha dispensadora de ração"
+      },
+      {
+        type: "p",
+        text: "Transforma parte da alimentação em uma atividade de busca e estimulação."
+      },
+      {
+        type: "quote",
+        text: "Brincadeiras curtas e frequentes podem ajudar a enriquecer a rotina do seu cão."
+      },
+      {
+        type: "h",
+        text: "Como começar"
+      },
+      {
+        type: "list",
+        items: [
+          "Apresente um brinquedo por vez.",
+          "Comece com atividades fáceis.",
+          "Observe se o brinquedo é adequado ao porte do animal.",
+          "Supervisione as brincadeiras."
+        ]
+      }
+    ]
+  },
+  {
+    slug: "como-escolher-roupa-para-pet-no-frio",
+    title: "Como escolher a roupa certa para o seu pet no frio",
+    excerpt: "Aprenda a medir seu animal, escolher tecidos confortáveis e entender quando uma roupa pode ser útil.",
+    category: "Roupas",
+    date: "10 de nov. de 2026",
+    reading: "6 min",
+    emoji: "🧣",
+    blocks: [
+      {
+        type: "p",
+        text: "Roupas para pets podem ajudar a manter o conforto em dias frios, principalmente para animais mais sensíveis às baixas temperaturas."
+      },
+      {
+        type: "h",
+        text: "Quem pode precisar de roupa?"
+      },
+      {
+        type: "list",
+        items: [
+          "Animais de pelo curto.",
+          "Filhotes e pets idosos.",
+          "Animais que sentem frio com facilidade."
+        ]
+      },
+      {
+        type: "h",
+        text: "Como medir seu pet"
+      },
+      {
+        type: "list",
+        items: [
+          "Comprimento: da base do pescoço até o início da cauda.",
+          "Tórax: meça a parte mais larga do peito.",
+          "Pescoço: meça sem apertar a fita."
+        ]
+      },
+      {
+        type: "p",
+        text: "Confira a tabela de medidas do fabricante antes de comprar. A roupa deve permitir que o animal caminhe e se movimente normalmente."
+      },
+      {
+        type: "h",
+        text: "O que evitar"
+      },
+      {
+        type: "list",
+        items: [
+          "Roupas apertadas.",
+          "Peças com partes pequenas que possam ser engolidas.",
+          "Tecidos que causem irritação.",
+          "Deixar a roupa molhada no animal."
+        ]
+      },
+      {
+        type: "quote",
+        text: "O conforto e a liberdade de movimento devem vir sempre em primeiro lugar."
+      }
+    ]
+  },
+  {
+    slug: "brinquedos-para-gatos-o-que-funciona",
+    title: "Brinquedos para gatos: o que realmente funciona",
+    excerpt: "Entenda como estimular o instinto de caça dos gatos com brincadeiras simples e seguras.",
+    category: "Brinquedos",
+    date: "29 de out. de 2026",
+    reading: "4 min",
+    emoji: "🐈",
+    blocks: [
+      {
+        type: "p",
+        text: "Gatos são curiosos e gostam de atividades que estimulem seus sentidos. Brinquedos que simulam movimentos de pequenas presas podem despertar seu interesse."
+      },
+      {
+        type: "h",
+        text: "Varinhas com penas"
+      },
+      {
+        type: "p",
+        text: "Movimente a varinha de maneira suave, com pequenas pausas e mudanças de direção. Deixe o gato perseguir o brinquedo."
+      },
+      {
+        type: "h",
+        text: "Bolinhas"
+      },
+      {
+        type: "p",
+        text: "Bolinhas leves e de tamanho adequado podem estimular a curiosidade e a atividade física."
+      },
+      {
+        type: "h",
+        text: "Túneis e caixas"
+      },
+      {
+        type: "p",
+        text: "Muitos gatos gostam de explorar espaços fechados e esconderijos. Túneis próprios para pets podem enriquecer o ambiente."
+      },
+      {
+        type: "h",
+        text: "Cuidados importantes"
+      },
+      {
+        type: "list",
+        items: [
+          "Evite deixar linhas e fios soltos ao alcance do gato.",
+          "Retire brinquedos danificados.",
+          "Supervisione brinquedos com peças pequenas.",
+          "Alterne as brincadeiras para manter o interesse."
+        ]
+      },
+      {
+        type: "quote",
+        text: "Alguns minutos de brincadeira diária podem fazer diferença na rotina do seu gato."
+      }
+    ]
+  }
+];
+
+
+// ======================================================
+// 4. ESTILOS DO SITE
+// ======================================================
+
+const CSS = `
+:root {
+  --cream: #fff8f0;
+  --cream-deep: #fdeede;
+  --ink: #2b2118;
+  --ink-soft: #6b5c4d;
+  --coral: #ff7a59;
+  --coral-dark: #e85f3d;
+  --teal: #2f9e8f;
+  --yellow: #ffc94d;
+  --white: #fff;
+  --line: #ecdcc9;
+  --radius: 18px;
+  --shadow: 0 10px 30px rgba(43,33,24,.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: Inter, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, serif;
+  line-height: 1.2;
+}
+
+.container {
+  width: 100%;
+  max-width: 1120px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(255,248,240,.97);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(10px);
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 72px;
+  gap: 15px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: Georgia, serif;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.brand-mark {
+  background: var(--coral);
+  padding: 7px 11px;
+  border-radius: 12px;
+}
+
+.brand em {
+  color: var(--coral);
+}
+
+.nav {
+  display: flex;
+  gap: 8px;
+}
+
+.nav a {
+  padding: 8px 14px;
+  border-radius: 30px;
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+
+.nav a:hover,
+.nav a.active {
+  background: var(--ink);
+  color: white;
+}
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 20px;
+  border-radius: 30px;
+  font-weight: 700;
+  transition: .2s;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: var(--coral);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: var(--coral-dark);
+  transform: translateY(-2px);
+}
+
+.btn-buy {
+  background: var(--ink);
+  color: white;
+  padding: 9px 15px;
+  font-size: .85rem;
+}
+
+.btn-buy:hover {
+  background: var(--teal);
+}
+
+.hero {
+  padding: 65px 0;
+  background:
+    radial-gradient(circle at 85% 15%, rgba(255,201,77,.35), transparent 45%),
+    radial-gradient(circle at 10% 80%, rgba(47,158,143,.18), transparent 45%);
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.eyebrow {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 30px;
+  background: white;
+  border: 1px solid var(--line);
+  font-size: .8rem;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+}
+
+.hero h1 span {
+  color: var(--coral);
+}
+
+.lead {
+  color: var(--ink-soft);
+  font-size: 1.1rem;
+}
+
+.hero-art {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border-radius: 30px;
+  background: white;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  font-size: 8rem;
+}
+
+.section {
+  padding: 55px 0;
+}
+
+.section-alt {
+  background: white;
+  border-top: 1px solid var(--line);
+}
+
+.section-head {
+  margin-bottom: 28px;
+}
+
+.section-head h2 {
+  font-size: 2rem;
+}
+
+.section-head p {
+  color: var(--ink-soft);
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: .2s;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+
+.product-media {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 3;
+  background: var(--cream-deep);
+  overflow: hidden;
+}
+
+.product-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 8px;
+}
+
+.image-placeholder {
+  font-size: 5rem;
+}
+
+.store-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 5px 11px;
+  border-radius: 20px;
+  font-size: .7rem;
+  font-weight: bold;
+  color: white;
+  background: #2d3277;
+}
+
+.store-tiktok-shop {
+  background: #111;
+}
+
+.product-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 18px;
+}
+
+.product-category {
+  color: var(--teal);
+  font-size: .75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.product-name {
+  font-size: 1.15rem;
+}
+
+.product-desc {
+  color: var(--ink-soft);
+  font-size: .9rem;
+}
+
+.product-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-top: 14px;
+  margin-top: auto;
+  border-top: 1px dashed var(--line);
+}
+
+.product-price {
+  font-family: Georgia, serif;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* =====================================================
+   ÁREA DA IMAGEM NOS DETALHES DO PRODUTO
+   ===================================================== */
+
+.product-detail {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  padding: 45px 0;
+  align-items: start;
+}
+
+.product-detail-media {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.product-detail-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 450px;
+  object-fit: cover;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 0;
+}
+
+.product-detail-media .main-image {
+  display: block;
+  grid-column: auto;
+  width: 100%;
+  height: 500px;
+  min-height: 500px;
+  object-fit: cover;
+}
+
+/* =====================================================
+   RESTANTE DOS ESTILOS
+   ===================================================== */
+
+.product-detail h1 {
+  font-size: 2rem;
+}
+
+.price-tag {
+  font-size: 2rem;
+  font-weight: bold;
+  font-family: Georgia, serif;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.tag-list li {
+  background: var(--cream-deep);
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: .8rem;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.filters a {
+  padding: 8px 15px;
+  border-radius: 25px;
+  background: white;
+  border: 1px solid var(--line);
+  font-weight: 600;
+}
+
+.filters a.active,
+.filters a:hover {
+  background: var(--ink);
+  color: white;
+}
+
+.article-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+.article-card {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.article-media {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 9;
+  background: var(--cream-deep);
+  font-size: 3rem;
+}
+
+.article-body {
+  padding: 20px;
+}
+
+.article-meta {
+  font-size: .8rem;
+  color: var(--ink-soft);
+}
+
+.pill {
+  background: var(--cream-deep);
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+.article-title {
+  font-size: 1.2rem;
+}
+
+.article-excerpt {
+  color: var(--ink-soft);
+}
+
+.link-arrow {
+  color: var(--coral);
+  font-weight: bold;
+}
+
+.affiliate-banner {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+  margin: 25px 0;
+  border-radius: 16px;
+  background: var(--cream-deep);
+  border: 1px dashed #e2c9a8;
+  color: var(--ink-soft);
+  font-size: .9rem;
+}
+
+.affiliate-banner p {
+  margin: 0;
+}
+
+.page-head {
+  padding: 50px 0 10px;
+}
+
+.page-head h1 {
+  font-size: 2.5rem;
+}
+
+.page-head p {
+  color: var(--ink-soft);
+}
+
+.article-page {
+  padding: 45px 20px 65px;
+}
+
+.article-header {
+  max-width: 760px;
+  margin: 0 auto 35px;
+}
+
+.article-header h1 {
+  font-size: 2.5rem;
+}
+
+.prose {
+  max-width: 720px;
+  margin: auto;
+  font-size: 1.05rem;
+}
+
+.prose h2 {
+  margin-top: 35px;
+}
+
+.prose blockquote {
+  padding: 18px;
+  border-left: 4px solid var(--coral);
+  background: white;
+  border-radius: 10px;
+}
+
+.prose li {
+  margin-bottom: 8px;
+}
+
+.related {
+  max-width: 900px;
+  margin: 55px auto 0;
+}
+
+.site-footer {
+  margin-top: 40px;
+  padding: 45px 0 25px;
+  background: var(--ink);
+  color: white;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.footer-text {
+  color: #bfae9d;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-legal {
+  padding-top: 20px;
+  margin-top: 25px;
+  border-top: 1px solid #574a3f;
+  color: #bfae9d;
+  font-size: .8rem;
+}
+
+.error-page {
+  text-align: center;
+  padding: 90px 20px;
+}
+
+.empty-state {
+  padding: 35px;
+  color: var(--ink-soft);
+  background: white;
+  border-radius: var(--radius);
+  text-align: center;
+}
+
+/* =====================================================
+   RESPONSIVIDADE
+   ===================================================== */
+
+@media (max-width: 800px) {
+  .hero-inner,
+  .product-detail {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-art {
+    max-width: 300px;
+    margin: auto;
+  }
+
+  .header-inner {
+    flex-wrap: wrap;
+    padding: 12px 0;
+  }
+
+  .nav {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .nav a {
+    flex: 1;
+    text-align: center;
+    padding: 8px 5px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+  }
+
+  .product-detail-media img,
+  .product-detail-media .main-image {
+    height: 420px;
+    min-height: 420px;
+  }
+}
+
+@media (max-width: 480px) {
+  .product-detail h1 {
+    font-size: 1.6rem;
+  }
+
+  .hero {
+    padding: 40px 0;
+  }
+
+  .section-head h2 {
+    font-size: 1.6rem;
+  }
+
+  .product-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .product-footer .btn {
+    width: 100%;
+  }
+
+  .product-detail-media img,
+  .product-detail-media .main-image {
+    height: 350px;
+    min-height: 350px;
+  }
+}
+`;
+
+
+// ======================================================
+// 5. FUNÇÕES GERAIS
+// ======================================================
+
+function esc(value) {
+  return String(value ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function slugify(value) {
+  return String(value)
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+}
+
+function bySlug(list, slug) {
+  return list.find(item => item.slug === slug) || null;
+}
+
+function categoryName(category) {
+  return CATEGORIES[category] || "Outros";
+}
+
+function storeName(store) {
+  return STORES[store] || "Loja";
+}
+
+function safeProductImages(product) {
+  const images = Array.isArray(product.images) && product.images.length
+    ? product.images
+    : [product.image];
+
+  return images.filter(image =>
+    typeof image === "string" &&
+    image.startsWith("/img/") &&
+    !image.includes("..")
+  );
+}
+
+
+// ======================================================
+// 6. CABEÇALHO
+// ======================================================
+
+function header(active) {
+  function navLink(path, label, key) {
+    return `
+      <a href="${path}" ${active === key ? 'class="active"' : ""}>
+        ${label}
+      </a>
+    `;
+  }
+
+  return `
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/" class="brand">
+          <span class="brand-mark">🐾</span>
+          <span>Patinha <em>&amp;</em> Cia</span>
+        </a>
+
+        <nav class="nav">
+          ${navLink("/", "Início", "home")}
+          ${navLink("/produtos", "Produtos", "produtos")}
+          ${navLink("/blog", "Artigos", "blog")}
+          ${navLink("/sobre", "Sobre", "sobre")}
+        </nav>
+      </div>
+    </header>
+  `;
+}
+
+
+// ======================================================
+// 7. RODAPÉ
+// ======================================================
+
+function footer() {
+  return `
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <h3>🐾 Patinha &amp; Cia</h3>
+          <p class="footer-text">
+            Dicas e produtos selecionados para cuidar melhor do seu pet.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <a href="/">Início</a>
+          <a href="/produtos">Produtos</a>
+          <a href="/blog">Artigos</a>
+          <a href="/sobre">Sobre e divulgação</a>
+        </div>
+      </div>
+
+      <div class="container footer-legal">
+        Participamos de programas de afiliados. Podemos receber
+        comissão pelas compras realizadas através dos nossos links,
+        sem custo adicional para você.
+
+        <br><br>
+        © ${new Date().getFullYear()} Patinha &amp; Cia.
+        Todos os direitos reservados.
+      </div>
+    </footer>
+  `;
+}
+
+
+// ======================================================
+// 8. AVISO DE AFILIADOS
+// ======================================================
+
+function disclosure() {
+  return `
+    <aside class="affiliate-banner">
+      <span aria-hidden="true">🤝</span>
+      <p>
+        Este site contém links para compras para você conhecer produtos. 
+      </p>
+    </aside>
+  `;
+}
+
+
+// ======================================================
+// 9. ESTRUTURA HTML
+// ======================================================
+
+function layout(options) {
+  return `<!DOCTYPE html>
+  <html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>${esc(options.title)}</title>
+    <meta name="description" content="${esc(options.description)}">
+    <meta name="theme-color" content="#fff8f0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>${CSS}</style>
+  </head>
+
+  <body>
+    ${header(options.active)}
+
+    <main>
+      ${options.body}
+    </main>
+
+    ${footer()}
+  </body>
+  </html>`;
+}
+
+
+// ======================================================
+// 10. IMAGENS DOS PRODUTOS
+// ======================================================
+
+function productMedia(product, detail = false) {
+  const images = safeProductImages(product);
+
+  if (!images.length) {
+    return `<span class="image-placeholder" aria-hidden="true">${esc(product.emoji || "🐾")}</span>`;
+  }
+
+  if (!detail) {
+    return `
+      <img
+        src="${esc(images[0])}"
+        alt="${esc(product.name)}"
+        loading="lazy"
+        onerror="this.style.display='none';this.nextElementSibling.hidden=false"
+      >
+
+      <span class="image-placeholder" hidden>${esc(product.emoji || "🐾")}</span>
+    `;
+  }
+
+  return images.map((image, index) => `
+    <img
+      src="${esc(image)}"
+      alt="${esc(product.name)} - Foto ${index + 1}"
+      class="${index === 0 ? "main-image" : ""}"
+      loading="${index === 0 ? "eager" : "lazy"}"
+      onerror="this.style.display='none'"
+    >
+  `).join("");
+}
+
+
+// ======================================================
+// 11. CARD DE PRODUTO
+// ======================================================
+
+function productCard(product) {
+  return `
+    <article class="product-card">
+      <a
+        href="/produtos/${encodeURIComponent(product.slug)}"
+        class="product-media"
+        aria-label="${esc(product.name)}"
+      >
+        ${productMedia(product)}
+
+        <span class="store-badge store-${esc(product.store)}">
+          ${esc(storeName(product.store))}
+        </span>
+      </a>
+
+      <div class="product-body">
+        <p class="product-category">
+          ${esc(categoryName(product.category))}
+        </p>
+
+        <h3 class="product-name">
+          <a href="/produtos/${encodeURIComponent(product.slug)}">
+            ${esc(product.name)}
+          </a>
+        </h3>
+
+        <p class="product-desc">
+          ${esc(product.description)}
+        </p>
+
+        <div class="product-footer">
+          <span class="product-price">
+            ${esc(product.price || "Consulte o preço")}
+          </span>
+
+          <a
+            class="btn btn-buy"
+            href="${esc(product.url)}"
+            target="_blank"
+            rel="sponsored nofollow noopener noreferrer"
+          >
+            Ver oferta ↗
+          </a>
+        </div>
+      </div>
+    </article>
+  `;
+}
+
+
+// ======================================================
+// 12. GRADE DE PRODUTOS
+// ======================================================
+
+function productGrid(products) {
+  if (!products.length) {
+    return `
+      <div class="empty-state">
+        Nenhum produto encontrado nesta categoria.
+      </div>
+    `;
+  }
+
+  return `
+    <div class="product-grid">
+      ${products.map(productCard).join("")}
+    </div>
+  `;
+}
+
+
+// ======================================================
+// 13. CARD DE ARTIGO
+// ======================================================
+
+function articleCard(article) {
+  return `
+    <article class="article-card">
+      <a
+        href="/blog/${encodeURIComponent(article.slug)}"
+        class="article-media"
+      >
+        ${esc(article.emoji || "🐾")}
+      </a>
+
+      <div class="article-body">
+        <p class="article-meta">
+          <span class="pill">${esc(article.category)}</span>
+          ${esc(article.date)} · ${esc(article.reading)}
+        </p>
+
+        <h3 class="article-title">
+          <a href="/blog/${encodeURIComponent(article.slug)}">
+            ${esc(article.title)}
+          </a>
+        </h3>
+
+        <p class="article-excerpt">
+          ${esc(article.excerpt)}
+        </p>
+
+        <a
+          href="/blog/${encodeURIComponent(article.slug)}"
+          class="link-arrow"
+        >
+          Ler artigo →
+        </a>
+      </div>
+    </article>
+  `;
+}
+
+
+// ======================================================
+// 14. PÁGINA INICIAL
+// ======================================================
+
+function homePage() {
+  const featured = PRODUCTS.filter(product => product.featured);
+
+  const body = `
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <span class="eyebrow">
+            Cães, gatos e muito carinho 🐾
+          </span>
+
+          <h1>
+            Achados que seu pet
+            <span>vai amar</span>,
+            escolhidos com carinho.
+          </h1>
+
+          <p class="lead">
+            Dicas práticas e produtos selecionados para
+            deixar a rotina do seu pet mais confortável,
+            saudável e feliz.
+          </p>
+
+          <a href="/produtos" class="btn btn-primary">
+            Conhecer produtos
+          </a>
+
+          <a href="/blog" class="btn">
+            Ler artigos
+          </a>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          🐕
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      ${disclosure()}
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Produtos em destaque</h2>
+          <p>Escolhas para facilitar o dia a dia do seu pet.</p>
+        </div>
+
+        ${productGrid(featured.length ? featured : PRODUCTS)}
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Últimos artigos</h2>
+          <p>Informações e dicas para cuidar melhor dos seus animais.</p>
+        </div>
+
+        <div class="article-grid">
+          ${ARTICLES.slice(0, 3).map(articleCard).join("")}
+        </div>
+      </div>
+    </section>
+  `;
+
+  return layout({
+    title: "Patinha & Cia — Produtos e dicas para pets",
+    description: SITE.description,
+    active: "home",
+    body
+  });
+}
+
+
+// ======================================================
+// 15. CATÁLOGO DE PRODUTOS
+// ======================================================
+
+function productsPage(url) {
+  const category = url.searchParams.get("categoria") || "";
+
+  const filtered = category
+    ? PRODUCTS.filter(product => product.category === category)
+    : PRODUCTS;
+
+  const categories = Object.entries(CATEGORIES)
+    .filter(([key]) => PRODUCTS.some(product => product.category === key));
+
+  const filters = `
+    <div class="filters">
+      <a href="/produtos" class="${!category ? "active" : ""}">
+        Todos
+      </a>
+
+      ${categories.map(([key, label]) => `
+        <a
+          href="/produtos?categoria=${encodeURIComponent(key)}"
+          class="${category === key ? "active" : ""}"
+        >
+          ${esc(label)}
+        </a>
+      `).join("")}
+    </div>
+  `;
+
+  const body = `
+    <div class="container page-head">
+      <h1>Nosso catálogo</h1>
+      <p>
+        Produtos selecionados para deixar a vida
+        dos seus pets ainda melhor.
+      </p>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        ${filters}
+        ${productGrid(filtered)}
+        ${disclosure()}
+      </div>
+    </section>
+  `;
+
+  return layout({
+    title: "Catálogo de produtos — Patinha & Cia",
+    description: "Confira os produtos selecionados para cães e gatos.",
+    active: "produtos",
+    body
+  });
+}
+
+
+// ======================================================
+// 16. PÁGINA INDIVIDUAL DO PRODUTO
+// ======================================================
+
+function productPage(product) {
+  const images = productMedia(product, true);
+
+  const related = PRODUCTS
+    .filter(item =>
+      item.category === product.category &&
+      item.slug !== product.slug
+    )
+    .slice(0, 3);
+
+  const tags = Array.isArray(product.tags) ? product.tags : [];
+
+  const body = `
+    <div class="container">
+      <p style="padding-top:25px">
+        <a href="/produtos">Produtos</a> /
+        ${esc(categoryName(product.category))}
+      </p>
+
+      <div class="product-detail">
+        <div class="product-detail-media">
+          ${images}
+        </div>
+
+        <div>
+          <span
+            class="store-badge store-${esc(product.store)}"
+            style="position:static;display:inline-block"
+          >
+            ${esc(storeName(product.store))}
+          </span>
+
+          <h1>${esc(product.name)}</h1>
+
+          <p class="price-tag">
+            ${esc(product.price || "Consulte o preço")}
+          </p>
+
+          <p>${esc(product.description)}</p>
+
+          <a
+            class="btn btn-primary"
+            href="${esc(product.url)}"
+            target="_blank"
+            rel="sponsored nofollow noopener noreferrer"
+          >
+            Ver oferta na loja ↗
+          </a>
+
+          <ul class="tag-list">
+            ${tags.map(tag => `<li>#${esc(tag)}</li>`).join("")}
+          </ul>
+        </div>
+      </div>
+
+      ${related.length ? `
+        <section class="section">
+          <div class="section-head">
+            <h2>Você também pode gostar</h2>
+          </div>
+
+          ${productGrid(related)}
+        </section>
+      ` : ""}
+    </div>
+  `;
+
+  return layout({
+    title: product.name + " — Patinha & Cia",
+    description: product.description,
+    active: "produtos",
+    body
+  });
+}
+
+
+// ======================================================
+// 17. PÁGINA DO BLOG
+// ======================================================
+
+function blogPage() {
+  const body = `
+    <div class="container page-head">
+      <h1>Artigos</h1>
+      <p>
+        Guias e dicas para o bem-estar de cães e gatos.
+      </p>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="article-grid">
+          ${ARTICLES.map(articleCard).join("")}
+        </div>
+      </div>
+    </section>
+  `;
+
+  return layout({
+    title: "Artigos sobre pets — Patinha & Cia",
+    description: "Dicas práticas para cuidar dos seus pets.",
+    active: "blog",
+    body
+  });
+}
+
+
+// ======================================================
+// 18. CONTEÚDO DOS ARTIGOS
+// ======================================================
+
+function renderArticleBlock(block) {
+  if (block.type === "h") {
+    return `<h2>${esc(block.text)}</h2>`;
+  }
+
+  if (block.type === "quote") {
+    return `<blockquote>${esc(block.text)}</blockquote>`;
+  }
+
+  if (block.type === "list") {
+    return `
+      <ul>
+        ${(block.items || []).map(item =>
+          `<li>${esc(item)}</li>`
+        ).join("")}
+      </ul>
+    `;
+  }
+
+  return `<p>${esc(block.text)}</p>`;
+}
+
+
+// ======================================================
+// 19. PÁGINA INDIVIDUAL DO ARTIGO
+// ======================================================
+
+function articlePage(article) {
+  const next = ARTICLES
+    .filter(item => item.slug !== article.slug)
+    .slice(0, 2);
+
+  const body = `
+    <article class="container article-page">
+      <header class="article-header">
+        <p class="article-meta">
+          <span class="pill">${esc(article.category)}</span>
+          ${esc(article.date)} · ${esc(article.reading)} de leitura
+        </p>
+
+        <h1>${esc(article.title)}</h1>
+
+        <p class="article-excerpt">
+          ${esc(article.excerpt)}
+        </p>
+
+        ${disclosure()}
+      </header>
+
+      <div class="prose">
+        ${(article.blocks || []).map(renderArticleBlock).join("")}
+      </div>
+
+      ${next.length ? `
+        <section class="related">
+          <h2>Continue lendo</h2>
+
+          <div class="article-grid">
+            ${next.map(articleCard).join("")}
+          </div>
+        </section>
+      ` : ""}
+    </article>
+  `;
+
+  return layout({
+    title: article.title + " — Patinha & Cia",
+    description: article.excerpt,
+    active: "blog",
+    body
+  });
+}
+
+
+// ======================================================
+// 20. PÁGINA SOBRE
+// ======================================================
+
+function aboutPage() {
+  const body = `
+    <article class="container article-page">
+      <header class="article-header">
+        <h1>Sobre a Patinha &amp; Cia</h1>
+
+        <p class="article-excerpt">
+          Um espaço feito para quem quer cuidar melhor
+          dos seus animais e encontrar produtos úteis
+          para o dia a dia dos pets.
+        </p>
+      </header>
+
+      <div class="prose">
+        <h2>Como escolhemos os produtos</h2>
+
+        <p>
+          Cada item é selecionado considerando sua
+          utilidade para a rotina do pet, as informações
+          disponíveis e o preço em relação ao que oferece.
+        </p>
+
+        <h2>Divulgação de afiliados</h2>
+
+        <p>
+          Participamos de programas de afiliados do
+          Mercado Livre e de outras lojas parceiras.
+          Ao clicar em um link de produto e concluir
+          a compra, podemos receber uma comissão.
+        </p>
+
+        <ul>
+          <li>Você não paga nada a mais por isso.</li>
+          <li>O preço final é definido pela loja.</li>
+          <li>Os links de afiliados são identificados no site.</li>
+        </ul>
+
+        <h2>Preços e disponibilidade</h2>
+
+        <p>
+          Os valores mostrados no site são de referência
+          e podem mudar sem aviso. Confira sempre o preço
+          final diretamente na loja antes de comprar.
+        </p>
+
+        <h2>Contato</h2>
+
+        <p>
+          Sugestões, correções ou parcerias:
+          <a href="mailto:${SITE.email}" class="link-arrow">
+            ${SITE.email}
+          </a>
+        </p>
+      </div>
+    </article>
+  `;
+
+  return layout({
+    title: "Sobre — Patinha & Cia",
+    description: "Conheça a Patinha & Cia.",
+    active: "sobre",
+    body
+  });
+}
+
+
+// ======================================================
+// 21. PÁGINA NÃO ENCONTRADA
+// ======================================================
+
+function notFoundPage() {
+  const body = `
+    <main class="container error-page">
+      <p style="font-size:4rem">🐶</p>
+
+      <h1>Página não encontrada</h1>
+
+      <p>
+        O endereço que você acessou não existe
+        ou foi movido.
+      </p>
+
+      <a href="/" class="btn btn-primary">
+        Voltar para o início
+      </a>
+    </main>
+  `;
+
+  return layout({
+    title: "Página não encontrada — Patinha & Cia",
+    description: "Página não encontrada.",
+    active: "",
+    body
+  });
+}
+
+
+// ======================================================
+// 22. RESPOSTA HTML
+// ======================================================
+
+function htmlResponse(body, status = 200) {
+  return new Response(body, {
+    status,
+    headers: {
+      "content-type": "text/html; charset=utf-8",
+      "cache-control": "public, max-age=0, must-revalidate",
+      "x-content-type-options": "nosniff"
+    }
+  });
+}
+
+
+// ======================================================
+// 23. ROTAS DO SITE
+// ======================================================
+
+export default {
+  async fetch(request, env, ctx) {
+    const url = new URL(request.url);
+
+    let path = decodeURIComponent(url.pathname);
+
+    if (path.length > 1 && path.endsWith("/")) {
+      path = path.slice(0, -1);
+    }
+
+    // Página inicial
+    if (path === "/") {
+      return htmlResponse(homePage());
+    }
+
+    // Catálogo
+    if (path === "/produtos") {
+      return htmlResponse(productsPage(url));
+    }
+
+    // Página individual do produto
+    if (path.startsWith("/produtos/")) {
+      const slug = path.slice("/produtos/".length);
+      const product = bySlug(PRODUCTS, slug);
+
+      if (product) {
+        return htmlResponse(productPage(product));
+      }
+
+      return htmlResponse(notFoundPage(), 404);
+    }
+
+    // Blog
+    if (path === "/blog") {
+      return htmlResponse(blogPage());
+    }
+
+    // Artigo individual
+    if (path.startsWith("/blog/")) {
+      const slug = path.slice("/blog/".length);
+      const article = bySlug(ARTICLES, slug);
+
+      if (article) {
+        return htmlResponse(articlePage(article));
+      }
+
+      return htmlResponse(notFoundPage(), 404);
+    }
+
+    // Sobre
+    if (path === "/sobre") {
+      return htmlResponse(aboutPage());
+    }
+
+    // Página inexistente
+    return htmlResponse(notFoundPage(), 404);
+  }
+};
