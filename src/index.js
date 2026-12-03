@@ -1,8 +1,8 @@
 
 const SITE = {
-  name: "Patinha & Cia",
+  name: "Tuppaw",
   description: "Produtos selecionados e dicas para cuidar melhor dos seus pets.",
-  email: "contato@patinhaecia.com.br"
+  email: "contato@tuppaw.com.br"
 };
 
 const STORES = {
@@ -30,48 +30,41 @@ const PRODUCTS = [
     price: "R$ 69,99",
     url: "https://meli.la/2GHmZPS",
     image: "/img/produto1.png",
-    images: [
-      "/img/produto1.png"
-    ],
+    images: ["/img/produto1.png"],
     description: "Procurando praticidade no dia a dia do seu pet, mesmo quando você sai de casa? Esse kit comedouro e bebedouro 2 em 1 funciona por gravidade, sem precisar de energia elétrica, perfeito para gatos e cachorros de pequeno e médio porte. Ideal para quem trabalha fora, faz passeios curtos ou quer deixar a rotina de alimentação do animal mais tranquila.",
     emoji: "🐾",
     featured: true,
     tags: ["cães", "gatos", "alimentação"]
   },
   {
-    slug: "Kit Escova Rasqueadeira Pet + Luva Removedora de Pelos de Cachorro e Gato Tira Pelos Mortos Pelo Longo e Curto Boa Dica",
+    slug: "kit-escova-rasqueadeira-pet",
     name: "Kit Escova Rasqueadeira Pet + Luva Removedora de Pelos de Cachorro e Gato Tira Pelos Mortos Pelo Longo e Curto Boa Dica",
     category: "higiene",
     store: "mercado-livre",
     price: "R$ 25,50",
     url: "https://meli.la/1L6nk9D",
     image: "/img/produto2.png",
-    images: [
-      "/img/produto2.png"
-    ],
+    images: ["/img/produto2.png"],
     description: "Este kit foi desenvolvido para facilitar a remoção de pelos soltos no dia a dia, mantendo o ambiente mais limpo e a pelagem do animal mais saudável. Composto por uma Luva Removedora de Pelos e uma Escova Rasqueadeira, permite tanto a limpeza superficial quanto uma remoção mais profunda dos pelos acumulados.",
     emoji: "🐾",
     featured: true,
     tags: ["cães", "gatos", "higiene", "cuidados"]
   },
   {
-    slug: "Tapete Higiênico Descartável Luxena para Cães e Gatos 50x60 cm com 50 Unidades e Eliminação de Odor Com Camadas De Proteção",
+    slug: "tapete-higienico-descartavel-luxena",
     name: "Tapete Higiênico Descartável Luxena para Cães e Gatos 50x60 cm com 50 Unidades e Eliminação de Odor Com Camadas De Proteção",
     category: "higiene",
     store: "mercado-livre",
     price: "R$ 46,90",
     url: "https://meli.la/19FUM2H",
     image: "/img/produto3.png",
-    images: [
-      "/img/produto3.png"
-    ],
+    images: ["/img/produto3.png"],
     description: "Mantenha sua casa limpa e seu pet confortável com o Tapete Higiênico Descartável Ultra Absorvente. Produzido com materiais de alta qualidade, oferece absorção rápida, controle de odores e proteção contra vazamentos, proporcionando muito mais praticidade no dia a dia. Para uma melhor absorção e segurança utilize 2 tapetes. Principais Benefícios: Pacote com 50 unidades; Medidas de 50 x 60 cm; Gel superabsorvente para secagem rápida; Fitas adesivas que mantêm o tapete firme no chão e Barreiras laterais que ajudam a evitar vazamentos",
     emoji: "🐾",
     featured: true,
     tags: ["cães", "gatos", "higiene", "cuidados"]
   }
 ];
-
 
 // ======================================================
 // 3. ARTIGOS DO BLOG
@@ -91,42 +84,27 @@ const ARTICLES = [
         type: "p",
         text: "Cansaço físico e cansaço mental são coisas diferentes. Um cão que corre muito, mas não usa o faro, pode continuar agitado dentro de casa."
       },
-      {
-        type: "h",
-        text: "1. Tapete olfativo"
-      },
+      { type: "h", text: "1. Tapete olfativo" },
       {
         type: "p",
         text: "Espalhe petiscos entre as tiras de feltro e deixe o cão farejar. É uma atividade interessante para estimular o comportamento natural de busca."
       },
-      {
-        type: "h",
-        text: "2. Bolinha com guizo"
-      },
+      { type: "h", text: "2. Bolinha com guizo" },
       {
         type: "p",
         text: "Prefira bolinhas próprias para animais, resistentes e de tamanho adequado ao porte do seu cão."
       },
-      {
-        type: "h",
-        text: "3. Mordedor de corda"
-      },
+      { type: "h", text: "3. Mordedor de corda" },
       {
         type: "p",
         text: "Pode ser usado em brincadeiras supervisionadas de cabo de guerra. Verifique regularmente se o brinquedo está soltando fios."
       },
-      {
-        type: "h",
-        text: "4. Brinquedos recheáveis"
-      },
+      { type: "h", text: "4. Brinquedos recheáveis" },
       {
         type: "p",
         text: "Podem ser preenchidos com alimentos adequados para cães e ajudam a manter o animal ocupado."
       },
-      {
-        type: "h",
-        text: "5. Bolinha dispensadora de ração"
-      },
+      { type: "h", text: "5. Bolinha dispensadora de ração" },
       {
         type: "p",
         text: "Transforma parte da alimentação em uma atividade de busca e estimulação."
@@ -135,10 +113,7 @@ const ARTICLES = [
         type: "quote",
         text: "Brincadeiras curtas e frequentes podem ajudar a enriquecer a rotina do seu cão."
       },
-      {
-        type: "h",
-        text: "Como começar"
-      },
+      { type: "h", text: "Como começar" },
       {
         type: "list",
         items: [
@@ -175,10 +150,7 @@ const ARTICLES = [
           "Animais que sentem frio com facilidade."
         ]
       },
-      {
-        type: "h",
-        text: "Como medir seu pet"
-      },
+      { type: "h", text: "Como medir seu pet" },
       {
         type: "list",
         items: [
@@ -191,10 +163,7 @@ const ARTICLES = [
         type: "p",
         text: "Confira a tabela de medidas do fabricante antes de comprar. A roupa deve permitir que o animal caminhe e se movimente normalmente."
       },
-      {
-        type: "h",
-        text: "O que evitar"
-      },
+      { type: "h", text: "O que evitar" },
       {
         type: "list",
         items: [
@@ -223,34 +192,22 @@ const ARTICLES = [
         type: "p",
         text: "Gatos são curiosos e gostam de atividades que estimulem seus sentidos. Brinquedos que simulam movimentos de pequenas presas podem despertar seu interesse."
       },
-      {
-        type: "h",
-        text: "Varinhas com penas"
-      },
+      { type: "h", text: "Varinhas com penas" },
       {
         type: "p",
         text: "Movimente a varinha de maneira suave, com pequenas pausas e mudanças de direção. Deixe o gato perseguir o brinquedo."
       },
-      {
-        type: "h",
-        text: "Bolinhas"
-      },
+      { type: "h", text: "Bolinhas" },
       {
         type: "p",
         text: "Bolinhas leves e de tamanho adequado podem estimular a curiosidade e a atividade física."
       },
-      {
-        type: "h",
-        text: "Túneis e caixas"
-      },
+      { type: "h", text: "Túneis e caixas" },
       {
         type: "p",
         text: "Muitos gatos gostam de explorar espaços fechados e esconderijos. Túneis próprios para pets podem enriquecer o ambiente."
       },
-      {
-        type: "h",
-        text: "Cuidados importantes"
-      },
+      { type: "h", text: "Cuidados importantes" },
       {
         type: "list",
         items: [
@@ -267,7 +224,6 @@ const ARTICLES = [
     ]
   }
 ];
-
 
 // ======================================================
 // 4. ESTILOS DO SITE
@@ -289,13 +245,9 @@ const CSS = `
   --shadow: 0 10px 30px rgba(43,33,24,.08);
 }
 
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
-html {
-  scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
@@ -306,15 +258,9 @@ body {
   line-height: 1.65;
 }
 
-img {
-  display: block;
-  max-width: 100%;
-}
+img { display: block; max-width: 100%; }
 
-a {
-  color: inherit;
-  text-decoration: none;
-}
+a { color: inherit; text-decoration: none; }
 
 h1, h2, h3 {
   font-family: Georgia, serif;
@@ -360,14 +306,9 @@ h1, h2, h3 {
   border-radius: 12px;
 }
 
-.brand em {
-  color: var(--coral);
-}
+.brand em { color: var(--coral); }
 
-.nav {
-  display: flex;
-  gap: 8px;
-}
+.nav { display: flex; gap: 8px; }
 
 .nav a {
   padding: 8px 14px;
@@ -376,8 +317,7 @@ h1, h2, h3 {
   font-weight: 600;
 }
 
-.nav a:hover,
-.nav a.active {
+.nav a:hover, .nav a.active {
   background: var(--ink);
   color: white;
 }
@@ -410,9 +350,7 @@ h1, h2, h3 {
   font-size: .85rem;
 }
 
-.btn-buy:hover {
-  background: var(--teal);
-}
+.btn-buy:hover { background: var(--teal); }
 
 .hero {
   padding: 65px 0;
@@ -438,13 +376,9 @@ h1, h2, h3 {
   font-weight: bold;
 }
 
-.hero h1 {
-  font-size: clamp(2.2rem, 5vw, 3.5rem);
-}
+.hero h1 { font-size: clamp(2.2rem, 5vw, 3.5rem); }
 
-.hero h1 span {
-  color: var(--coral);
-}
+.hero h1 span { color: var(--coral); }
 
 .lead {
   color: var(--ink-soft);
@@ -462,26 +396,18 @@ h1, h2, h3 {
   font-size: 8rem;
 }
 
-.section {
-  padding: 55px 0;
-}
+.section { padding: 55px 0; }
 
 .section-alt {
   background: white;
   border-top: 1px solid var(--line);
 }
 
-.section-head {
-  margin-bottom: 28px;
-}
+.section-head { margin-bottom: 28px; }
 
-.section-head h2 {
-  font-size: 2rem;
-}
+.section-head h2 { font-size: 2rem; }
 
-.section-head p {
-  color: var(--ink-soft);
-}
+.section-head p { color: var(--ink-soft); }
 
 .product-grid {
   display: grid;
@@ -520,9 +446,7 @@ h1, h2, h3 {
   padding: 8px;
 }
 
-.image-placeholder {
-  font-size: 5rem;
-}
+.image-placeholder { font-size: 5rem; }
 
 .store-badge {
   position: absolute;
@@ -536,9 +460,7 @@ h1, h2, h3 {
   background: #2d3277;
 }
 
-.store-tiktok-shop {
-  background: #111;
-}
+.store-tiktok-shop { background: #111; }
 
 .product-body {
   display: flex;
@@ -554,9 +476,7 @@ h1, h2, h3 {
   text-transform: uppercase;
 }
 
-.product-name {
-  font-size: 1.15rem;
-}
+.product-name { font-size: 1.15rem; }
 
 .product-desc {
   color: var(--ink-soft);
@@ -578,10 +498,6 @@ h1, h2, h3 {
   font-size: 1.2rem;
   font-weight: bold;
 }
-
-/* =====================================================
-   ÁREA DA IMAGEM NOS DETALHES DO PRODUTO
-   ===================================================== */
 
 .product-detail {
   display: grid;
@@ -619,13 +535,7 @@ h1, h2, h3 {
   object-fit: cover;
 }
 
-/* =====================================================
-   RESTANTE DOS ESTILOS
-   ===================================================== */
-
-.product-detail h1 {
-  font-size: 2rem;
-}
+.product-detail h1 { font-size: 2rem; }
 
 .price-tag {
   font-size: 2rem;
@@ -663,8 +573,7 @@ h1, h2, h3 {
   font-weight: 600;
 }
 
-.filters a.active,
-.filters a:hover {
+.filters a.active, .filters a:hover {
   background: var(--ink);
   color: white;
 }
@@ -690,9 +599,7 @@ h1, h2, h3 {
   font-size: 3rem;
 }
 
-.article-body {
-  padding: 20px;
-}
+.article-body { padding: 20px; }
 
 .article-meta {
   font-size: .8rem;
@@ -705,13 +612,9 @@ h1, h2, h3 {
   border-radius: 20px;
 }
 
-.article-title {
-  font-size: 1.2rem;
-}
+.article-title { font-size: 1.2rem; }
 
-.article-excerpt {
-  color: var(--ink-soft);
-}
+.article-excerpt { color: var(--ink-soft); }
 
 .link-arrow {
   color: var(--coral);
@@ -730,34 +633,22 @@ h1, h2, h3 {
   font-size: .9rem;
 }
 
-.affiliate-banner p {
-  margin: 0;
-}
+.affiliate-banner p { margin: 0; }
 
-.page-head {
-  padding: 50px 0 10px;
-}
+.page-head { padding: 50px 0 10px; }
 
-.page-head h1 {
-  font-size: 2.5rem;
-}
+.page-head h1 { font-size: 2.5rem; }
 
-.page-head p {
-  color: var(--ink-soft);
-}
+.page-head p { color: var(--ink-soft); }
 
-.article-page {
-  padding: 45px 20px 65px;
-}
+.article-page { padding: 45px 20px 65px; }
 
 .article-header {
   max-width: 760px;
   margin: 0 auto 35px;
 }
 
-.article-header h1 {
-  font-size: 2.5rem;
-}
+.article-header h1 { font-size: 2.5rem; }
 
 .prose {
   max-width: 720px;
@@ -765,9 +656,7 @@ h1, h2, h3 {
   font-size: 1.05rem;
 }
 
-.prose h2 {
-  margin-top: 35px;
-}
+.prose h2 { margin-top: 35px; }
 
 .prose blockquote {
   padding: 18px;
@@ -776,9 +665,7 @@ h1, h2, h3 {
   border-radius: 10px;
 }
 
-.prose li {
-  margin-bottom: 8px;
-}
+.prose li { margin-bottom: 8px; }
 
 .related {
   max-width: 900px;
@@ -798,9 +685,7 @@ h1, h2, h3 {
   gap: 30px;
 }
 
-.footer-text {
-  color: #bfae9d;
-}
+.footer-text { color: #bfae9d; }
 
 .footer-links {
   display: flex;
@@ -829,15 +714,8 @@ h1, h2, h3 {
   text-align: center;
 }
 
-/* =====================================================
-   RESPONSIVIDADE
-   ===================================================== */
-
 @media (max-width: 800px) {
-  .hero-inner,
-  .product-detail {
-    grid-template-columns: 1fr;
-  }
+  .hero-inner, .product-detail { grid-template-columns: 1fr; }
 
   .hero-art {
     max-width: 300px;
@@ -860,9 +738,7 @@ h1, h2, h3 {
     padding: 8px 5px;
   }
 
-  .footer-inner {
-    flex-direction: column;
-  }
+  .footer-inner { flex-direction: column; }
 
   .product-detail-media img,
   .product-detail-media .main-image {
@@ -872,26 +748,18 @@ h1, h2, h3 {
 }
 
 @media (max-width: 480px) {
-  .product-detail h1 {
-    font-size: 1.6rem;
-  }
+  .product-detail h1 { font-size: 1.6rem; }
 
-  .hero {
-    padding: 40px 0;
-  }
+  .hero { padding: 40px 0; }
 
-  .section-head h2 {
-    font-size: 1.6rem;
-  }
+  .section-head h2 { font-size: 1.6rem; }
 
   .product-footer {
     align-items: flex-start;
     flex-direction: column;
   }
 
-  .product-footer .btn {
-    width: 100%;
-  }
+  .product-footer .btn { width: 100%; }
 
   .product-detail-media img,
   .product-detail-media .main-image {
@@ -900,7 +768,6 @@ h1, h2, h3 {
   }
 }
 `;
-
 
 // ======================================================
 // 5. FUNÇÕES GERAIS
@@ -948,7 +815,6 @@ function safeProductImages(product) {
   );
 }
 
-
 // ======================================================
 // 6. CABEÇALHO
 // ======================================================
@@ -967,7 +833,7 @@ function header(active) {
       <div class="container header-inner">
         <a href="/" class="brand">
           <span class="brand-mark">🐾</span>
-          <span>Patinha <em>&amp;</em> Cia</span>
+          <span>Tuppaw</span>
         </a>
 
         <nav class="nav">
@@ -981,7 +847,6 @@ function header(active) {
   `;
 }
 
-
 // ======================================================
 // 7. RODAPÉ
 // ======================================================
@@ -991,8 +856,9 @@ function footer() {
     <footer class="site-footer">
       <div class="container footer-inner">
         <div>
-          <h3>🐾 Patinha &amp; Cia</h3>
+          <h3>🐾 Tuppaw</h3>
           <p class="footer-text">
+            Tudo para quem faz parte da família.
             Dicas e produtos selecionados para cuidar melhor do seu pet.
           </p>
         </div>
@@ -1011,13 +877,12 @@ function footer() {
         sem custo adicional para você.
 
         <br><br>
-        © ${new Date().getFullYear()} Patinha &amp; Cia.
+        © ${new Date().getFullYear()} Tuppaw.
         Todos os direitos reservados.
       </div>
     </footer>
   `;
 }
-
 
 // ======================================================
 // 8. AVISO DE AFILIADOS
@@ -1028,12 +893,12 @@ function disclosure() {
     <aside class="affiliate-banner">
       <span aria-hidden="true">🤝</span>
       <p>
-        Este site contém links para compras para você conhecer produtos. 
+        Este site contém links para compras para você conhecer produtos.
+        Alguns links podem gerar comissão para a Tuppaw, sem custo adicional.
       </p>
     </aside>
   `;
 }
-
 
 // ======================================================
 // 9. ESTRUTURA HTML
@@ -1048,6 +913,10 @@ function layout(options) {
     <title>${esc(options.title)}</title>
     <meta name="description" content="${esc(options.description)}">
     <meta name="theme-color" content="#fff8f0">
+
+    <meta property="og:site_name" content="Tuppaw">
+    <meta property="og:title" content="${esc(options.title)}">
+    <meta property="og:description" content="${esc(options.description)}">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1067,7 +936,6 @@ function layout(options) {
   </body>
   </html>`;
 }
-
 
 // ======================================================
 // 10. IMAGENS DOS PRODUTOS
@@ -1103,7 +971,6 @@ function productMedia(product, detail = false) {
     >
   `).join("");
 }
-
 
 // ======================================================
 // 11. CARD DE PRODUTO
@@ -1158,7 +1025,6 @@ function productCard(product) {
   `;
 }
 
-
 // ======================================================
 // 12. GRADE DE PRODUTOS
 // ======================================================
@@ -1178,7 +1044,6 @@ function productGrid(products) {
     </div>
   `;
 }
-
 
 // ======================================================
 // 13. CARD DE ARTIGO
@@ -1220,7 +1085,6 @@ function articleCard(article) {
     </article>
   `;
 }
-
 
 // ======================================================
 // 14. PÁGINA INICIAL
@@ -1294,13 +1158,12 @@ function homePage() {
   `;
 
   return layout({
-    title: "Patinha & Cia — Produtos e dicas para pets",
+    title: "Tuppaw — Produtos e dicas para pets",
     description: SITE.description,
     active: "home",
     body
   });
 }
-
 
 // ======================================================
 // 15. CATÁLOGO DE PRODUTOS
@@ -1352,13 +1215,12 @@ function productsPage(url) {
   `;
 
   return layout({
-    title: "Catálogo de produtos — Patinha & Cia",
+    title: "Catálogo de produtos — Tuppaw",
     description: "Confira os produtos selecionados para cães e gatos.",
     active: "produtos",
     body
   });
 }
-
 
 // ======================================================
 // 16. PÁGINA INDIVIDUAL DO PRODUTO
@@ -1432,13 +1294,12 @@ function productPage(product) {
   `;
 
   return layout({
-    title: product.name + " — Patinha & Cia",
+    title: product.name + " — Tuppaw",
     description: product.description,
     active: "produtos",
     body
   });
 }
-
 
 // ======================================================
 // 17. PÁGINA DO BLOG
@@ -1463,13 +1324,12 @@ function blogPage() {
   `;
 
   return layout({
-    title: "Artigos sobre pets — Patinha & Cia",
+    title: "Artigos sobre pets — Tuppaw",
     description: "Dicas práticas para cuidar dos seus pets.",
     active: "blog",
     body
   });
 }
-
 
 // ======================================================
 // 18. CONTEÚDO DOS ARTIGOS
@@ -1496,7 +1356,6 @@ function renderArticleBlock(block) {
 
   return `<p>${esc(block.text)}</p>`;
 }
-
 
 // ======================================================
 // 19. PÁGINA INDIVIDUAL DO ARTIGO
@@ -1541,13 +1400,12 @@ function articlePage(article) {
   `;
 
   return layout({
-    title: article.title + " — Patinha & Cia",
+    title: article.title + " — Tuppaw",
     description: article.excerpt,
     active: "blog",
     body
   });
 }
-
 
 // ======================================================
 // 20. PÁGINA SOBRE
@@ -1557,7 +1415,7 @@ function aboutPage() {
   const body = `
     <article class="container article-page">
       <header class="article-header">
-        <h1>Sobre a Patinha &amp; Cia</h1>
+        <h1>Sobre a Tuppaw</h1>
 
         <p class="article-excerpt">
           Um espaço feito para quem quer cuidar melhor
@@ -1597,27 +1455,17 @@ function aboutPage() {
           e podem mudar sem aviso. Confira sempre o preço
           final diretamente na loja antes de comprar.
         </p>
-
-        <h2>Contato</h2>
-
-        <p>
-          Sugestões, correções ou parcerias:
-          <a href="mailto:${SITE.email}" class="link-arrow">
-            ${SITE.email}
-          </a>
-        </p>
       </div>
     </article>
   `;
 
   return layout({
-    title: "Sobre — Patinha & Cia",
-    description: "Conheça a Patinha & Cia.",
+    title: "Sobre — Tuppaw",
+    description: "Conheça a Tuppaw.",
     active: "sobre",
     body
   });
 }
-
 
 // ======================================================
 // 21. PÁGINA NÃO ENCONTRADA
@@ -1642,13 +1490,12 @@ function notFoundPage() {
   `;
 
   return layout({
-    title: "Página não encontrada — Patinha & Cia",
+    title: "Página não encontrada — Tuppaw",
     description: "Página não encontrada.",
     active: "",
     body
   });
 }
-
 
 // ======================================================
 // 22. RESPOSTA HTML
@@ -1665,7 +1512,6 @@ function htmlResponse(body, status = 200) {
   });
 }
 
-
 // ======================================================
 // 23. ROTAS DO SITE
 // ======================================================
@@ -1680,17 +1526,14 @@ export default {
       path = path.slice(0, -1);
     }
 
-    // Página inicial
     if (path === "/") {
       return htmlResponse(homePage());
     }
 
-    // Catálogo
     if (path === "/produtos") {
       return htmlResponse(productsPage(url));
     }
 
-    // Página individual do produto
     if (path.startsWith("/produtos/")) {
       const slug = path.slice("/produtos/".length);
       const product = bySlug(PRODUCTS, slug);
@@ -1702,12 +1545,10 @@ export default {
       return htmlResponse(notFoundPage(), 404);
     }
 
-    // Blog
     if (path === "/blog") {
       return htmlResponse(blogPage());
     }
 
-    // Artigo individual
     if (path.startsWith("/blog/")) {
       const slug = path.slice("/blog/".length);
       const article = bySlug(ARTICLES, slug);
@@ -1719,12 +1560,10 @@ export default {
       return htmlResponse(notFoundPage(), 404);
     }
 
-    // Sobre
     if (path === "/sobre") {
       return htmlResponse(aboutPage());
     }
 
-    // Página inexistente
     return htmlResponse(notFoundPage(), 404);
   }
 };
