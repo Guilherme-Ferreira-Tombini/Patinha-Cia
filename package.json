@@ -1,0 +1,26 @@
+{
+  "name": "patinha-cia",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Guilherme-Ferreira-Tombini/Patinha-Cia.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Guilherme-Ferreira-Tombini/Patinha-Cia/issues"
+  },
+  "homepage": "https://github.com/Guilherme-Ferreira-Tombini/Patinha-Cia#readme",
+  "devDependencies": {
+    "wrangler": "^4.170.0"
+  }
+}
