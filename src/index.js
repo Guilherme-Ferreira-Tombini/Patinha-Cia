@@ -63,6 +63,20 @@ const PRODUCTS = [
     emoji: "🐾",
     featured: true,
     tags: ["cães", "gatos", "higiene", "cuidados"]
+  },
+   {
+    slug: "Alicate Cortador De Unha Pet Cães Gatos + Lixa Profissional",
+    name: "Alicate Cortador De Unha Pet Cães Gatos + Lixa Profissional",
+    category: "higiene",
+    store: "mercado-livre",
+    price: "R$ 19,99",
+    url: "https://meli.la/2W98C3T",
+    image: "/img/produto4.png",
+    images: ["/img/produto4.png"],
+    description: "Cuide das unhas do seu pet em casa, com segurança e sem precisar ir ao petshop.",
+    emoji: "🐾",
+    featured: true,
+    tags: ["cães", "gatos", "higiene", "cuidados"]
   }
 ];
 
