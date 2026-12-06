@@ -31,7 +31,7 @@ const PRODUCTS = [
     url: "https://meli.la/2GHmZPS",
     image: "/img/produto1.png",
     images: ["/img/produto1.png"],
-    description: "Procurando praticidade no dia a dia do seu pet, mesmo quando você sai de casa? Esse kit comedouro e bebedouro 2 em 1 funciona por gravidade, sem precisar de energia elétrica, perfeito para gatos e cachorros de pequeno e médio porte. Ideal para quem trabalha fora, faz passeios curtos ou quer deixar a rotina de alimentação do animal mais tranquila.",
+    description: "Procurando praticidade no dia a dia do seu pet, mesmo quando você sai de casa? Esse kit comedouro e bebedouro 2 em 1 funciona por gravidade, sem precisar de energia elétrica, perfeito para gatos e cachorros de pequeno e médio porte.",
     emoji: "🐾",
     featured: true,
     tags: ["cães", "gatos", "alimentação"]
@@ -59,7 +59,7 @@ const PRODUCTS = [
     url: "https://meli.la/19FUM2H",
     image: "/img/produto3.png",
     images: ["/img/produto3.png"],
-    description: "Mantenha sua casa limpa e seu pet confortável com o Tapete Higiênico Descartável Ultra Absorvente. Produzido com materiais de alta qualidade, oferece absorção rápida, controle de odores e proteção contra vazamentos, proporcionando muito mais praticidade no dia a dia. Para uma melhor absorção e segurança utilize 2 tapetes. Principais Benefícios: Pacote com 50 unidades; Medidas de 50 x 60 cm; Gel superabsorvente para secagem rápida; Fitas adesivas que mantêm o tapete firme no chão e Barreiras laterais que ajudam a evitar vazamentos",
+    description: "Mantenha sua casa limpa e seu pet confortável com o Tapete Higiênico Descartável Ultra Absorvente. Produzido com materiais de alta qualidade, oferece absorção rápida, controle de odores e proteção contra vazamentos, proporcionando muito mais praticidade no dia a dia.",
     emoji: "🐾",
     featured: true,
     tags: ["cães", "gatos", "higiene", "cuidados"]
@@ -77,6 +77,34 @@ const PRODUCTS = [
     emoji: "🐾",
     featured: true,
     tags: ["cães", "gatos", "higiene", "cuidados"]
+  },
+  {
+    slug: "Kit 8 Brinquedos Interativos Para Gato Com Varinha Diversão",
+    name: "Kit 8 Brinquedos Interativos Para Gato Com Varinha Diversão",
+    category: "brinquedos",
+    store: "mercado-livre",
+    price: "R$ 24,90",
+    url: "https://meli.la/1kiQyef",
+    image: "/img/produto5.png",
+    images: ["/img/produto5.png"],
+    description: "Este kit contém 8 brinquedos interativos para gatos. Os brinquedos são sortidos e serão enviados aleatoriamente, conforme a disponibilidade em estoque. Cada kit inclui uma varinha.",
+    emoji: "🐾",
+    featured: true,
+    tags: ["gatos", "brinquedos", "kits"]
+  },
+  {
+    slug: "Seringa P/ Dar Aplicar Medicar Remedio Seguro Cães Gatinhos",
+    name: "Seringa P/ Dar Aplicar Medicar Remedio Seguro Cães Gatinhos",
+    category: "saude",
+    store: "mercado-livre",
+    price: "R$ 19,00",
+    url: "https://meli.la/1uUAysJ",
+    image: "/img/produto6.png",
+    images: ["/img/produto6.png"],
+    description: "Este aplicador de comprimidos é uma ferramenta essencial para manter a saúde do seu pet em dia. Com ele, você poderá administrar medicamentos em formato de comprimidos ou líquidos, além de alimentos líquidos/pastosos. Agora dar remédios, suplementos e alimentos ficou ainda mais fácil! Basta colocar um pouco de água na seringa, encaixar o comprimido na ponta de silicone e injetar o conteúdo diretamente na boca do seu pet.",
+    emoji: "🐾",
+    featured: true,
+    tags: ["cães", "gatos", "medicamentos"]
   }
 ];
 
