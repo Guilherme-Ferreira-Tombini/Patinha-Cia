@@ -105,6 +105,20 @@ const PRODUCTS = [
     emoji: "🐾",
     featured: true,
     tags: ["cães", "gatos", "medicamentos"]
+  },
+  {
+    slug: "Coleira Cachorro Pitbull Fita Dupla Regulagem Vai Com Guia",
+    name: "Coleira Cachorro Pitbull Fita Dupla Regulagem Vai Com Guia",
+    category: "passeio",
+    store: "mercado-livre",
+    price: "R$ 36,00",
+    url: "https://meli.la/1pX6bEx",
+    image: "/img/produto7.png",
+    images: ["/img/produto7.png"],
+    description: "Peitoral totalmente produzido em fita dupla! Costurado, produzido com ferragens niqueladas, nosso peitoral proporciona segurança e durabilidade! Acompanha guia com mola anti impacto, super forte e que garante ainda mais confiança e tranquilidade no passeio!",
+    emoji: "🐾",
+    featured: true,
+    tags: ["cães", "gatos", "passeio", "segurança"]
   }
 ];
 
