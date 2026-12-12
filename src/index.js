@@ -45,7 +45,7 @@ const PRODUCTS = [
     url: "https://meli.la/1L6nk9D",
     image: "/img/produto2.png",
     images: ["/img/produto2.png"],
-    description: "Este kit foi desenvolvido para facilitar a remoção de pelos soltos no dia a dia, mantendo o ambiente mais limpo e a pelagem do animal mais saudável. Composto por uma Luva Removedora de Pelos e uma Escova Rasqueadeira, permite tanto a limpeza superficial quanto uma remoção mais profunda dos pelos acumulados.",
+    description: "Composto por uma Luva Removedora de Pelos e uma Escova Rasqueadeira, permite tanto a limpeza superficial quanto uma remoção mais profunda dos pelos acumulados.",
     emoji: "🐾",
     featured: true,
     tags: ["cães", "gatos", "higiene", "cuidados"]
@@ -101,7 +101,7 @@ const PRODUCTS = [
     url: "https://meli.la/1uUAysJ",
     image: "/img/produto6.png",
     images: ["/img/produto6.png"],
-    description: "Este aplicador de comprimidos é uma ferramenta essencial para manter a saúde do seu pet em dia. Com ele, você poderá administrar medicamentos em formato de comprimidos ou líquidos, além de alimentos líquidos/pastosos. Agora dar remédios, suplementos e alimentos ficou ainda mais fácil! Basta colocar um pouco de água na seringa, encaixar o comprimido na ponta de silicone e injetar o conteúdo diretamente na boca do seu pet.",
+    description: "Este aplicador de comprimidos é uma ferramenta essencial para manter a saúde do seu pet em dia. Com ele, você poderá administrar medicamentos em formato de comprimidos ou líquidos, além de alimentos líquidos/pastosos.",
     emoji: "🐾",
     featured: true,
     tags: ["cães", "gatos", "medicamentos"]
@@ -119,7 +119,35 @@ const PRODUCTS = [
     emoji: "🐾",
     featured: true,
     tags: ["cães", "gatos", "passeio", "segurança"]
-  }
+  },
+  {
+    slug: "Whiskas Sachê 85g Caixa 24 Un Mix Frango Atum Carne",
+    name: "Whiskas Sachê 85g Caixa 24 Un Mix Frango Atum Carne",
+    category: "alimentacao",
+    store: "mercado-livre",
+    price: "R$ 54,32",
+    url: "https://meli.la/1tpjQSd",
+    image: "/img/produto8.png",
+    images: ["/img/produto8.png"],
+    description: "Alimento rico em proteína animal de alto valor biológico, contém minerais como cálcio, fósforo, potássio e ferro, vitaminas A, D e E, fibras e ácidos graxos essenciais. Estes nutrientes promovem o fortalecimento do sistema imunológico do seu animal de estimação e o bom funcionamento de seus sistemas vitais.",
+    emoji: "🐾",
+    featured: true,
+    tags: ["gatos", "alimentacao", "saúde"]
+  },
+  {
+    slug: "Localizador Smart Tag Find My para Pet com Coleira Compatível com iPhone Branco",
+    name: "Localizador Smart Tag Find My para Pet com Coleira Compatível com iPhone Branco",
+    category: "roupas",
+    store: "mercado-livre",
+    price: "R$ 31,42",
+    url: "https://meli.la/24h2WMH",
+    image: "/img/produto9.png",
+    images: ["/img/produto9.png"],
+    description: "Localizador inteligente para pets, compatível com iPhone. Permite rastrear a localização do seu animal de estimação em tempo real, garantindo mais segurança e tranquilidade durante passeios e atividades ao ar livre.",
+    emoji: "🐾",
+    featured: true,
+    tags: ["cães", "gatos", "segurança", "passeio"]
+  },
 ];
 
 // ======================================================
