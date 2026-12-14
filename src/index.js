@@ -13,7 +13,7 @@ const STORES = {
 const CATEGORIES = {
   alimentacao: "Alimentação",
   brinquedos: "Brinquedos",
-  roupas: "Roupas e acessórios",
+  roupas: "Roupas e acessPeitoral ergonômico promoforce de náilon para cães e gatos, azul-turquesa L com guia e faórios",
   higiene: "Higiene",
   passeio: "Passeio",
   conforto: "Conforto",
@@ -144,6 +144,20 @@ const PRODUCTS = [
     image: "/img/produto9.png",
     images: ["/img/produto9.png"],
     description: "Localizador inteligente para pets, compatível com iPhone. Permite rastrear a localização do seu animal de estimação em tempo real, garantindo mais segurança e tranquilidade durante passeios e atividades ao ar livre.",
+    emoji: "🐾",
+    featured: true,
+    tags: ["cães", "gatos", "segurança", "passeio"]
+  },
+  {
+    slug: "Peitoral Ergonômico Promoforce De Náilon Para Cães E Gatos, Azul-turquesa L Com Guia E Faixa Reflexiva L- 7 Kg A 10 Kg",
+    name: "Peitoral Ergonômico Promoforce De Náilon Para Cães E Gatos, Azul-turquesa L Com Guia E Faixa Reflexiva L- 7 Kg A 10 Kg",
+    category: "saude",
+    store: "mercado-livre",
+    price: "R$ 23,99",
+    url: "https://meli.la/17P6xLF",
+    image: "/img/produto10.png",
+    images: ["/img/produto10.png"],
+    description: "Indicado para cães e gatos, este tamanho L é ideal para pets de 7 kg a 10 kg. Com peso de 100 g, oferece leveza sem abrir mão da segurança e da praticidade. Uma escolha funcional para quem busca bem-estar, controle e conforto em um único acessório para passeio.",
     emoji: "🐾",
     featured: true,
     tags: ["cães", "gatos", "segurança", "passeio"]
