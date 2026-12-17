@@ -13,7 +13,7 @@ const STORES = {
 const CATEGORIES = {
   alimentacao: "Alimentação",
   brinquedos: "Brinquedos",
-  roupas: "Roupas e acessPeitoral ergonômico promoforce de náilon para cães e gatos, azul-turquesa L com guia e faórios",
+  roupas: "Roupas e acessórios",
   higiene: "Higiene",
   passeio: "Passeio",
   conforto: "Conforto",
@@ -161,6 +161,20 @@ const PRODUCTS = [
     emoji: "🐾",
     featured: true,
     tags: ["cães", "gatos", "segurança", "passeio"]
+  },
+   {
+    slug: "Brinquedo Pelúcia Mordedor Com Apito Para Cachorro Abacate",
+    name: "Brinquedo Pelúcia Mordedor Com Apito Para Cachorro Abacate",
+    category: "brinquedos",
+    store: "mercado-livre",
+    price: "R$ 29,99",
+    url: "https://meli.la/31m8Wqx",
+    image: "/img/produto11.png",
+    images: ["/img/produto11.png"],
+    description: "Indicado para cães e gatos, este tamanho L é ideal para pets de 7 kg a 10 kg. Com peso de 100 g, oferece leveza sem abrir mão da segurança e da praticidade. Uma escolha funcional para quem busca bem-estar, controle e conforto em um único acessório para passeio.",
+    emoji: "🐾",
+    featured: true,
+    tags: ["cães", "gatos", "brinquedos", "diversão"]
   },
 ];
 
