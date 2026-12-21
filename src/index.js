@@ -176,6 +176,20 @@ const PRODUCTS = [
     featured: true,
     tags: ["cães", "gatos", "brinquedos", "diversão"]
   },
+   {
+    slug: "Casa De Cães Para Pet N4 Porte Pequeno Desmontável Caminha Preto",
+    name: "Casa De Cães Para Pet N4 Porte Pequeno Desmontável Caminha Preto",
+    category: "passeio",
+    store: "mercado-livre",
+    price: "R$ 54,99",
+    url: "https://meli.la/2bAPgCG",
+    image: "/img/produto12.png",
+    images: ["/img/produto12.png"],
+    description: "Ofereça ao seu pet um espaço confortável e seguro com esta casa para cães de porte pequeno. Desmontável e fácil de montar, proporciona um ambiente acolhedor para descanso e lazer.",
+    emoji: "🐾",
+    featured: true,
+    tags: ["cães", "gatos", "passeio", "conforto"]
+  },
 ];
 
 // ======================================================
