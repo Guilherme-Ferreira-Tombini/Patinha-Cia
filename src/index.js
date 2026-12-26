@@ -196,6 +196,7 @@ const PRODUCTS = [
 // 3. ARTIGOS DO BLOG
 // ======================================================
 
+
 const ARTICLES = [
   {
     slug: "brinquedos-que-gastam-energia-do-cao",
@@ -348,8 +349,209 @@ const ARTICLES = [
         text: "Alguns minutos de brincadeira diária podem fazer diferença na rotina do seu gato."
       }
     ]
+  },
+  {
+    slug: "cuidados-com-pet-que-fazem-diferenca",
+    title: "7 cuidados com seu pet que fazem toda a diferença na saúde dele",
+    excerpt: "Pequenos hábitos do dia a dia podem melhorar a qualidade de vida do seu cão ou gato. Veja o que merece atenção na rotina.",
+    category: "Cuidados",
+    date: "26 de dez. de 2026",
+    reading: "6 min",
+    emoji: "🐾",
+    blocks: [
+      {
+        type: "p",
+        text: "Cuidar de um pet vai muito além de oferecer comida e carinho. A saúde e o bem-estar dos animais dependem de pequenos cuidados diários que, muitas vezes, passam despercebidos. Criar uma rotina de atenção ajuda a prevenir problemas e proporciona uma vida mais confortável para seu companheiro."
+      },
+      {
+        type: "h",
+        text: "1. Observe a quantidade de água que ele bebe"
+      },
+      {
+        type: "p",
+        text: "A hidratação é essencial para o funcionamento do organismo. Mantenha sempre água limpa e fresca disponível. Uma mudança repentina na quantidade de água consumida pode ser um sinal de que algo não está bem."
+      },
+      {
+        type: "h",
+        text: "2. Cuide da higiene dos dentes"
+      },
+      {
+        type: "p",
+        text: "A saúde bucal também merece atenção. O acúmulo de placa pode causar mau hálito, inflamações e problemas nos dentes. Utilize produtos próprios para animais e converse com um veterinário sobre a frequência ideal de escovação."
+      },
+      {
+        type: "h",
+        text: "3. Não esqueça de limpar os ouvidos"
+      },
+      {
+        type: "p",
+        text: "Observe regularmente se existem mau cheiro, vermelhidão ou secreções. Não introduza cotonetes no canal auditivo. A limpeza deve ser feita com produtos apropriados e orientação veterinária."
+      },
+      {
+        type: "h",
+        text: "4. Mantenha as unhas no tamanho adequado"
+      },
+      {
+        type: "p",
+        text: "Unhas muito compridas podem atrapalhar a caminhada e causar desconforto. A frequência do corte varia de acordo com o animal e seu nível de atividade. Se não souber como cortar, procure ajuda profissional."
+      },
+      {
+        type: "h",
+        text: "5. Escove os pelos regularmente"
+      },
+      {
+        type: "p",
+        text: "A escovação ajuda a retirar pelos soltos, reduzir nós e observar alterações na pele. Escolha uma escova adequada ao tipo de pelagem e faça movimentos delicados."
+      },
+      {
+        type: "h",
+        text: "6. Reserve um momento para brincar"
+      },
+      {
+        type: "p",
+        text: "Brincadeiras estimulam o corpo e a mente. Bolinhas, brinquedos interativos, varinhas para gatos e atividades de farejamento podem ajudar a combater o tédio e enriquecer a rotina."
+      },
+      {
+        type: "h",
+        text: "7. Mantenha as consultas veterinárias em dia"
+      },
+      {
+        type: "p",
+        text: "Vacinas, controle de parasitas, avaliação nutricional e exames preventivos fazem parte dos cuidados importantes. Mesmo quando o animal parece saudável, as consultas ajudam a identificar possíveis problemas precocemente."
+      },
+      {
+        type: "quote",
+        text: "O melhor cuidado é aquele que acontece todos os dias, com atenção, carinho e responsabilidade."
+      },
+      {
+        type: "h",
+        text: "Monte uma rotina de cuidados"
+      },
+      {
+        type: "list",
+        items: [
+          "Ofereça água limpa e alimentação adequada.",
+          "Observe o comportamento e o apetite do seu pet.",
+          "Reserve tempo para brincadeiras e atividades.",
+          "Mantenha a higiene dos acessórios e do ambiente.",
+          "Não deixe consultas e vacinas para depois."
+        ]
+      },
+      {
+        type: "p",
+        text: "Cada animal tem necessidades diferentes. Por isso, adapte os cuidados à idade, ao porte, à espécie e às orientações do médico-veterinário."
+      }
+    ]
+  },
+  {
+    slug: "curiosidades-sobre-caes-e-gatos",
+    title: "10 curiosidades sobre cães e gatos que quase ninguém conhece",
+    excerpt: "Você sabia que o focinho dos cães é único e que os gatos podem reconhecer a voz dos tutores? Descubra fatos surpreendentes sobre os pets.",
+    category: "Curiosidades",
+    date: "26 de dez. de 2026",
+    reading: "7 min",
+    emoji: "🐶",
+    blocks: [
+      {
+        type: "p",
+        text: "Cães e gatos convivem conosco há muito tempo, mas ainda guardam características fascinantes. Alguns comportamentos que parecem estranhos têm explicações interessantes ligadas aos sentidos, à comunicação e aos instintos desses animais."
+      },
+      {
+        type: "h",
+        text: "1. O focinho dos cães é como uma impressão digital"
+      },
+      {
+        type: "p",
+        text: "As marcas e linhas presentes no focinho de cada cão possuem padrões individuais. Assim como nossas impressões digitais, elas podem ser diferentes de um animal para outro."
+      },
+      {
+        type: "h",
+        text: "2. Gatos conseguem reconhecer a voz de seus tutores"
+      },
+      {
+        type: "p",
+        text: "Estudos indicam que gatos conseguem distinguir a voz de pessoas conhecidas, inclusive de seus tutores. Isso não significa que sempre vão responder quando são chamados: muitas vezes, simplesmente preferem continuar fazendo o que estão fazendo."
+      },
+      {
+        type: "h",
+        text: "3. Cães conseguem perceber cheiros que nem imaginamos"
+      },
+      {
+        type: "p",
+        text: "O olfato dos cães é extremamente desenvolvido. Eles conseguem identificar odores muito sutis e utilizar esse sentido para explorar o ambiente, reconhecer pessoas e encontrar objetos."
+      },
+      {
+        type: "h",
+        text: "4. O ronronar dos gatos não significa apenas felicidade"
+      },
+      {
+        type: "p",
+        text: "Os gatos costumam ronronar quando estão relaxados, mas também podem fazer isso em situações de estresse, desconforto ou quando procuram se tranquilizar. É importante observar o restante do comportamento."
+      },
+      {
+        type: "h",
+        text: "5. Cães também sonham"
+      },
+      {
+        type: "p",
+        text: "Durante o sono, alguns cães movimentam as patas, mexem as orelhas e fazem pequenos sons. Esses movimentos podem acontecer durante fases do sono associadas aos sonhos."
+      },
+      {
+        type: "h",
+        text: "6. Os bigodes dos gatos são ferramentas de orientação"
+      },
+      {
+        type: "p",
+        text: "Os bigodes são pelos sensoriais muito sensíveis. Eles ajudam o gato a perceber mudanças no ambiente, detectar movimentos do ar e avaliar espaços. Nunca devem ser cortados por motivos estéticos."
+      },
+      {
+        type: "h",
+        text: "7. O nariz dos cães pode ajudar a identificar mudanças no ambiente"
+      },
+      {
+        type: "p",
+        text: "Além de reconhecer cheiros, os cães utilizam o focinho para investigar o mundo ao redor. Farejar é uma atividade natural e importante para o bem-estar deles."
+      },
+      {
+        type: "h",
+        text: "8. Gatos usam o corpo inteiro para se comunicar"
+      },
+      {
+        type: "p",
+        text: "A posição da cauda, das orelhas, dos olhos e até dos bigodes pode transmitir informações sobre o estado emocional do gato. Observar o conjunto desses sinais ajuda a entender melhor o animal."
+      },
+      {
+        type: "h",
+        text: "9. Cães podem aprender a identificar palavras"
+      },
+      {
+        type: "p",
+        text: "Com treinamento e repetição, muitos cães aprendem a associar palavras a objetos, ações e comandos. Alguns conseguem reconhecer nomes de brinquedos e diferenciar instruções."
+      },
+      {
+        type: "h",
+        text: "10. Cada gato tem um jeito próprio de demonstrar carinho"
+      },
+      {
+        type: "p",
+        text: "Piscar lentamente, esfregar a cabeça, ficar por perto e dormir próximo ao tutor podem ser formas de interação e confiança. Nem todo gato demonstra afeto da mesma maneira."
+      },
+      {
+        type: "quote",
+        text: "Quanto mais conhecemos nossos pets, melhor conseguimos entender suas necessidades e respeitar seu jeito de ser."
+      },
+      {
+        type: "h",
+        text: "O que essas curiosidades ensinam?"
+      },
+      {
+        type: "p",
+        text: "Cães e gatos possuem sentidos e formas de comunicação muito diferentes dos nossos. Observar seus hábitos, respeitar seus limites e aprender sobre seus comportamentos torna a convivência mais saudável e especial."
+      }
+    ]
   }
 ];
+
 
 // ======================================================
 // 4. ESTILOS DO SITE
@@ -1858,7 +2060,7 @@ function homePage() {
         </div>
 
         <div class="article-grid">
-          ${ARTICLES.slice(0, 3).map(articleCard).join("")}
+          ${[...ARTICLES].reverse().slice(0, 3).map(articleCard).join("")}
         </div>
       </div>
     </section>
@@ -2024,7 +2226,7 @@ function blogPage() {
     <section class="section">
       <div class="container">
         <div class="article-grid">
-          ${ARTICLES.map(articleCard).join("")}
+          ${[...ARTICLES].reverse().map(articleCard).join("")}
         </div>
       </div>
     </section>
